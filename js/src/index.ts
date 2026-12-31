@@ -3,7 +3,7 @@
  *
  * Structured client-side logging with batched delivery over the Loglog
  * ingestion protocol v1 (`POST /v1/logs`). See ../../README.md and
- * https://github.com/BasixTech/loglog for the protocol and design rationale.
+ * https://github.com/L-Chris/loglog for the protocol and design rationale.
  *
  * Design points:
  * - Caller-driven logging only; no console / exception / network interception.

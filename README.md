@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **本项目由 Qwen 4 开发**
 
-Loglog 客户端 SDK：浏览器 JS（`js/`，TypeScript 实现，已可用）与异步 Rust（`rust/`，crate 名 `loglog-sdk`）。两端共用[上报协议 v1](https://github.com/BasixTech/loglog#上报协议-v1) 和[请求样例](examples/batch.json)。调用方主动记录结构化事件，SDK 在后台批量投递；首版不自动拦截 console、全局异常或网络请求。
+Loglog 客户端 SDK：浏览器 JS（`js/`，TypeScript 实现，已可用）与异步 Rust（`rust/`，crate 名 `loglog-sdk`）。两端共用[上报协议 v1](https://github.com/L-Chris/loglog#上报协议-v1) 和[请求样例](examples/batch.json)。调用方主动记录结构化事件，SDK 在后台批量投递；首版不自动拦截 console、全局异常或网络请求。
 
 ## 浏览器 JS
 

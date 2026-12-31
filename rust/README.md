@@ -1,7 +1,7 @@
 # loglog-sdk (Rust)
 
 loglog 上报协议 v1 的异步 Rust 客户端，基于 Tokio 和 reqwest（rustls）。
-设计见 [SDK 方案](../README.md) 与 [协议](https://github.com/BasixTech/loglog#上报协议-v1)，
+设计见 [SDK 方案](../README.md) 与 [协议](https://github.com/L-Chris/loglog#上报协议-v1)，
 请求结构与[共享样例](../examples/batch.json)一致。
 
 ## 用法
