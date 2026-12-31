@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Test / coverage output
+coverage/
+
+# OS / editor noise
+.DS_Store
+*.log
+
+# Rust build output (rust/ crate)
+target/
+
+# NOTE: js/dist/ (ESM + TS declarations) is intentionally NOT ignored:
+# the MVP keeps build artifacts in the tree.

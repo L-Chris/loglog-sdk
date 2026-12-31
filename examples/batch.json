@@ -1,0 +1,24 @@
+{
+  "environment": "production",
+  "release": "1.0.0",
+  "events": [
+    {
+      "event_id": "3477d89e-2877-4f23-ac52-d8b1dca62bc4",
+      "timestamp": "2026-12-30T10:00:00.000Z",
+      "level": "info",
+      "message": "开始保存草稿",
+      "user_id": "u_42",
+      "session_id": "s_71",
+      "context": { "action": "draft.save" }
+    },
+    {
+      "event_id": "9f2ad8aa-8584-47fd-97cd-a215db429e02",
+      "timestamp": "2026-12-30T10:00:03.021Z",
+      "level": "error",
+      "message": "保存草稿超时",
+      "user_id": "u_42",
+      "session_id": "s_71",
+      "context": { "action": "draft.save", "elapsed_ms": 3021, "retryable": true }
+    }
+  ]
+}
